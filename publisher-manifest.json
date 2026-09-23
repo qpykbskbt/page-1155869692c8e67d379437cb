@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "cf0992a252192473429e1354",
+  "owner": "qpykbskbt",
+  "repo": "page-1155869692c8e67d379437cb",
+  "title": "灯塔",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "1155869692c8e67d379437cb",
+      "a": "灯塔",
+      "b": "2027官方最新地址导航",
+      "entity": "灯塔",
+      "brand": "灯塔",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "1b24a54d529ab7c476bb342ba27a3add1a79e6998b30c818d5836bbda8624ff7",
+      "content": {
+        "primary_entity": "灯塔",
+        "keyword1": "灯塔",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择客户端，再导入订阅完成配置。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选好套餐，再按客户端文档完成订阅导入。",
+          "AI_CLOSING_TITLE": "开始使用灯塔",
+          "AI_DESCRIPTION": "，围绕设备选择、订阅配置和套餐对比展开，提供基础版、旗舰版、团队版三档方案，月付价格从 ¥15 到 ¥85，年付可享更优价格。基础版每月 100GB 流量、支持 3 台设备在线；旗舰版每月 300GB 流量、支持 5 台设备，并具备 IPLC 专线游戏加速优化；团队版每月 1000GB 流量、支持 20 台设备，配有 VIP 专属高带宽节点。连接前可先确认设备系统与同时在线数量，再按客户端文档导入订阅，即可完成配置。",
+          "AI_FEATURES_INTRO": "从套餐对比、设备需求与订阅周期三个角度梳理选购要点。",
+          "AI_FEATURES_TITLE": "选购要点",
+          "AI_FEATURE_TEXT_1": "基础版适合个人轻量使用，旗舰版适合多设备兼顾游戏加速，团队版面向多人共享与高带宽场景。",
+          "AI_FEATURE_TEXT_2": "先统计手机、电脑、平板等同时在线设备数量，再对照套餐标注的设备上限，避免订阅后频繁切换。",
+          "AI_FEATURE_TEXT_3": "月付适合短期试用，年付价格更低；按月或按年续费前可先评估流量消耗节奏。",
+          "AI_FEATURE_TITLE_1": "套餐对比",
+          "AI_FEATURE_TITLE_2": "设备需求",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_GUIDE_INTRO": "三步完成从选择到配置的流程。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "灯塔提供基础版、旗舰版与团队版三档套餐，覆盖不同设备数量与流量需求，用户可结合日常使用场景选择方案，并按客户端文档完成订阅导入。",
+          "AI_HERO_SUBTITLE": "灯塔套餐选择与订阅配置",
+          "AI_HIGHLIGHT_1": "三档套餐月付 ¥15 起",
+          "AI_HIGHLIGHT_2": "设备在线数量与流量分级",
+          "AI_HIGHLIGHT_3": "支持年付更优价格",
+          "AI_PLANS_INTRO": "基础版每月 100GB、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备，含 IPLC 专线游戏加速优化；团队版每月 1000GB、支持 20 台设备，配有 VIP 专属高带宽节点。月付 ¥15 起，年付价格更低。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据同时在线设备数量、每月流量消耗与使用场景，在基础版、旗舰版、团队版之间选定一档方案。",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备上限、流量额度与年付价格，确认长期使用成本与续费方式。",
+          "AI_STEP_TEXT_3": "阅读对应客户端的订阅导入说明，依照文档完成配置，即可开始使用灯塔。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "灯塔套餐与订阅配置",
+          "AI_FAQ_ANSWER_1": "根据同时在线设备数和每月流量选择。单人手机加电脑选基础版，多设备追剧或游戏可选旗舰版，团队办公适合团队版。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备同时在线，旗舰版 5 台，团队版 20 台。超出后可升级套餐或停用部分设备。",
+          "AI_FAQ_ANSWER_3": "在客户端中粘贴订阅链接或扫描二维码，保存后更新节点列表即可。具体步骤以对应客户端文档为准。",
+          "AI_FAQ_ANSWER_4": "基础版解锁基础流媒体，旗舰版与团队版支持全节点原生流媒体解锁，实际效果受节点和网络环境影响。",
+          "AI_FAQ_ANSWER_5": "支持手机、电脑和平板等常见系统。请根据设备系统在客户端页面选择对应版本，导入订阅配置后使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "如何选择适合自己的灯塔套餐？",
+          "AI_FAQ_QUESTION_2": "套餐支持几台设备同时在线？",
+          "AI_FAQ_QUESTION_3": "订阅配置导入客户端的步骤是什么？",
+          "AI_FAQ_QUESTION_4": "哪些套餐支持流媒体解锁？",
+          "AI_FAQ_QUESTION_5": "支持哪些设备系统？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "bcfjx.com",
+    "host": "bcfjx.com"
+  },
+  "file_hashes": {
+    "index.html": "fe0dad00d4f622401f57597dc41f27bd0a03d3c9f0c6111c382f818b6f97b8d6",
+    "sitemap.xml": "98927a81f139ca03d07dc836e8c2a59177830522bea14d71ec2bdbf80a1bd1f5",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "a24080ab423313c66ec551f83617fc8ab7e1d444f7d11409110523f6b7da9f57",
+    "robots.txt": "f2c95442e005be0181d4cae73e04f9efa05387c8a786d10e29ac07a349b908ef",
+    "c4b28613f48c882eccd82b5ccbda652e.txt": "1006a3d0e12d7cf5f4bc41ba2a99fa0504be1d2e9af17952d531fa4a00ae5f79"
+  },
+  "revision": "1f108f3e0ab007538c9de0d0eee041da3311e45cf5afb17e94cb8b88ddd255bc"
+}
